@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# run-time output (results/ is tracked: it holds the paper's measured data)
+logs/
+data/mnist/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

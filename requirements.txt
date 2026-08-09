@@ -1,0 +1,8 @@
+# Tested with Python 3.9.19, torch 2.4.1+cu124, on one RTX 4080 SUPER (16 GB).
+torch>=2.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+# Only needed to rebuild the Section 7.7 data cache from raw MNIST;
+# the cached design matrices in data/posterior_cache/ make this optional.
+torchvision>=0.15

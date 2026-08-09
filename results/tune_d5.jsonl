@@ -1,0 +1,2 @@
+{"lr": 0.0003, "hidden": 128, "depth": 3, "n_colloc": 8192, "outer": 10, "sched": "cosine", "resample": 25, "clip": null, "input_scale": true, "inner": 1200, "rel_l2": 12.100901828554374, "linf": 13.054266929626465, "p_inf": 10.291656494140625, "wall_s": 79.61220717430115}
+{"lr": 0.0003, "hidden": 128, "depth": 4, "n_colloc": 8192, "outer": 10, "sched": "cosine", "resample": 25, "clip": null, "input_scale": true, "inner": 1200, "rel_l2": 12.100859039257767, "linf": 13.054220199584961, "p_inf": 10.291633605957031, "wall_s": 99.94399523735046}
