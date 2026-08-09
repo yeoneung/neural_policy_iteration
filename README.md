@@ -1,11 +1,8 @@
-# Neural Policy Iteration for Stochastic HJB Equations
+# Physics-Informed Policy Iteration for High-Dimensional Hamilton–Jacobi–Bellman Equations: Interior Error Bounds without Boundary Data
 
-Code and data for
+Yeongjong Kim, Minseok Kim, Yeoneung Kim, Namkyeong Cho
 
-> **Physics-Informed Policy Iteration for High-Dimensional Hamilton–Jacobi–Bellman
-> Equations: Interior Error Bounds without Boundary Data**
-> Yeongjong Kim, Minseok Kim, Yeoneung Kim, Namkyeong Cho
-
+Code and data for the paper above.
 **PINN-PI** solves stationary second-order HJB equations by Howard policy
 iteration in which every policy-evaluation step — a *linear* elliptic PDE — is
 approximated by a mesh-free neural residual solver, and policy improvement is a
